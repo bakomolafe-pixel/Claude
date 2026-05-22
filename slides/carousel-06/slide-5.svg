@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style type="text/css">@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800;900&amp;display=swap');</style></defs>
+<rect width="1080" height="1350" fill="#5BBFC4"/>
+<g>
+  <path d="M -100 1150 C 300 1100, 600 1230, 900 1100 L 1180 1100" stroke="#1A1A1A" stroke-width="118" fill="none" stroke-linecap="round"/>
+  <path d="M -100 1150 C 300 1100, 600 1230, 900 1100 L 1180 1100" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="22 22" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(940 1090) rotate(0)">
+  <rect x="-26" y="-46" width="52" height="92" rx="14" fill="#FFC107" stroke="#1F1F4D" stroke-width="2.5"/>
+  <path d="M -22 -32 L 22 -32 L 18 -8 L -18 -8 Z" fill="#1F2937"/>
+  <path d="M -18 12 L 18 12 L 22 36 L -22 36 Z" fill="#1F2937"/>
+  <rect x="-30" y="-22" width="4" height="8" fill="#1F1F4D"/>
+  <rect x="26" y="-22" width="4" height="8" fill="#1F1F4D"/>
+  <line x1="-14" y1="0" x2="14" y2="0" stroke="#1F1F4D" stroke-width="1.5" opacity="0.4"/>
+</g>
+<text x="1010" y="105" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="60" font-weight="900" fill="#FFFFFF" text-anchor="end">05</text>
+<text x="80" y="230" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="900" fill="#A6AAB0" text-anchor="start">
+<tspan x="80" dy="0">LOOK LIKE THE</tspan>
+</text>
+<text x="80" y="303" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="900" fill="#1F1F4D" text-anchor="start">
+<tspan x="80" dy="0">BIG BRANDS</tspan>
+</text>
+<text x="80" y="426" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#0F1B3D" text-anchor="start">
+<tspan x="80" dy="0">Reels, ads, brand films, product videos —</tspan>
+<tspan x="80" dy="35">edited by Midas Advantage to make you look</tspan>
+<tspan x="80" dy="35">10x more expensive.</tspan>
+</text>
+<g transform="translate(540 830)">
+  <rect x="-190" y="-46" width="380" height="92" rx="46" fill="#1F1F4D" stroke="#F4C542" stroke-width="3"/>
+  <text x="0" y="11" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">DM "VIDEO"</text>
+</g>
+<g transform="translate(80 1270)">
+  <circle cx="0" cy="0" r="16" fill="#F4C542" stroke="#1F1F4D" stroke-width="2"/>
+  <text x="0" y="5.44" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="900" fill="#1F1F4D" text-anchor="middle">M</text>
+  <text x="28" y="-2" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="800" fill="#1F1F4D" letter-spacing="1">MIDAS ADVANTAGE</text>
+  <text x="28" y="10" font-family="'Poppins','Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="500" fill="#1F1F4D" letter-spacing="2.5">DIGITAL · BRAND · SOCIAL</text>
+</g>
+</svg>
